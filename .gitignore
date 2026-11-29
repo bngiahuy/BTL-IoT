@@ -1,0 +1,7 @@
+# secrets
+secrets.h
+.env
+
+# OTA binaries are built with secrets.h, so the Wi-Fi password and the device token are inside them.
+# Do not publish them; versions, sizes and SHA-256 are listed in docs/evidence/T14/versions.md
+firmware/hub/ota/*.bin

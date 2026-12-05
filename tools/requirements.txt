@@ -1,0 +1,5 @@
+pyserial
+paho-mqtt>=2.0
+imageio-ffmpeg
+requests
+numpy

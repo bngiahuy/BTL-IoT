@@ -1,0 +1,6 @@
+paho-mqtt>=2.0
+flask
+requests
+cryptography   # only for GATEWAY_HTTPS=1 (phone microphone needs https)
+SpeechRecognition   # phone voice: speech-to-text (Google web API, needs internet)
+imageio-ffmpeg      # phone voice: decode the browser recording

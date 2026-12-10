@@ -1,0 +1,4 @@
+M-13: 20 on/off cycles of 'fan' (40 commands, 2.0 s each state)
+resets seen (uptime going backwards): 0
+failed requests: 0
+uptime at start 286 s, at end 384 s, firmware 1.2.0

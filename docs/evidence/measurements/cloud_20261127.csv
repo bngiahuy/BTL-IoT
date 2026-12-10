@@ -1,0 +1,11 @@
+sample,light_on,http_status,rpc_roundtrip_ms,telemetry_visible_ms
+0,true,200,633,5701
+1,false,200,675,5653
+2,true,200,666,5685
+3,false,200,669,5664
+4,true,200,751,5668
+5,false,200,659,5666
+6,true,200,717,5734
+7,false,200,635,5639
+8,true,200,685,5686
+9,false,200,669,5676

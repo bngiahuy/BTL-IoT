@@ -1,0 +1,68 @@
+clip,label,result,applied,rms,peak
+bat_den.spk1.t1.001.wav,bat_den,none,"[]",2841,32767
+bat_den.spk1.t1.002.wav,bat_den,none,"[]",1860,21664
+bat_den.spk1.t1.003.wav,bat_den,none,"[]",1688,12335
+bat_den.spk1.t1.004.wav,bat_den,ok,"[('light', 1)]",1695,12802
+bat_den.spk1.t1.005.wav,bat_den,none,"[]",1262,10510
+bat_den.spk1.t1.006.wav,bat_den,none,"[]",1374,14569
+bat_den.spk1.t1.007.wav,bat_den,none,"[]",1362,13529
+bat_den.spk1.t1.008.wav,bat_den,ok,"[('light', 1)]",2347,32768
+bat_quat.spk1.t1.001.wav,bat_quat,none,"[]",1563,32768
+bat_quat.spk1.t1.002.wav,bat_quat,none,"[]",1659,10980
+bat_quat.spk1.t1.003.wav,bat_quat,none,"[]",1661,10588
+bat_quat.spk1.t1.004.wav,bat_quat,none,"[]",1357,12456
+bat_quat.spk1.t1.005.wav,bat_quat,none,"[]",1109,10971
+bat_quat.spk1.t1.006.wav,bat_quat,none,"[]",2149,16267
+bat_quat.spk1.t1.007.wav,bat_quat,none,"[]",1714,13150
+bat_quat.spk1.t1.008.wav,bat_quat,none,"[]",1521,10913
+bat_quat.spk1.t1.009.wav,bat_quat,none,"[]",1961,17886
+bat_quat.spk1.t1.010.wav,bat_quat,ok,"[('fan', 1)]",1527,14113
+bat_quat.spk1.t1.011.wav,bat_quat,ok,"[('fan', 1)]",1616,12557
+bat_quat.spk1.t1.012.wav,bat_quat,none,"[]",1413,14548
+bat_quat.spk1.t1.013.wav,bat_quat,none,"[]",1563,12333
+bat_quat.spk1.t1.014.wav,bat_quat,none,"[]",1849,11972
+bat_quat.spk1.t1.015.wav,bat_quat,none,"[]",1308,11083
+noise.spk1.t1.001.wav,noise,ok,"[]",935,5917
+noise.spk1.t1.002.wav,noise,ok,"[]",757,25650
+noise.spk1.t1.003.wav,noise,ok,"[]",587,14345
+noise.spk1.t1.004.wav,noise,ok,"[]",584,3958
+noise.spk1.t1.005.wav,noise,ok,"[]",387,7593
+noise.spk1.t1.006.wav,noise,ok,"[]",578,16200
+noise.spk1.t1.007.wav,noise,ok,"[]",984,5149
+noise.spk1.t1.008.wav,noise,ok,"[]",909,16855
+noise.spk1.t1.009.wav,noise,ok,"[]",703,3662
+noise.spk1.t1.010.wav,noise,ok,"[]",842,7422
+noise.spk1.t1.011.wav,noise,ok,"[]",1242,16431
+noise.spk1.t1.012.wav,noise,ok,"[]",1105,12570
+noise.spk1.t1.013.wav,noise,ok,"[]",785,16091
+noise.spk1.t1.014.wav,noise,ok,"[]",925,20130
+noise.spk1.t1.015.wav,noise,ok,"[]",1371,12673
+tat_den.spk1.t1.001.wav,tat_den,none,"[]",1397,15338
+tat_den.spk1.t1.002.wav,tat_den,none,"[]",1584,16605
+tat_den.spk1.t1.003.wav,tat_den,none,"[]",2116,19553
+tat_den.spk1.t1.004.wav,tat_den,ok,"[('light', 0)]",1738,16099
+tat_den.spk1.t1.005.wav,tat_den,none,"[]",1174,14410
+tat_den.spk1.t1.006.wav,tat_den,ok,"[('light', 0)]",1031,10457
+tat_quat.spk1.t1.001.wav,tat_quat,none,"[]",1687,17626
+tat_quat.spk1.t1.002.wav,tat_quat,none,"[]",1608,14063
+tat_quat.spk1.t1.003.wav,tat_quat,ok,"[('fan', 0)]",1463,12011
+tat_quat.spk1.t1.004.wav,tat_quat,ok,"[('fan', 0)]",1620,13731
+tat_quat.spk1.t1.005.wav,tat_quat,ok,"[('fan', 0)]",1452,10575
+tat_quat.spk1.t1.006.wav,tat_quat,none,"[]",1382,16841
+tat_quat.spk1.t1.007.wav,tat_quat,none,"[]",1271,13571
+tat_quat.spk1.t1.008.wav,tat_quat,none,"[]",1439,14614
+unknown.spk1.t1.001.wav,unknown,ok,"[]",1388,15836
+unknown.spk1.t1.002.wav,unknown,ok,"[]",908,8883
+unknown.spk1.t1.003.wav,unknown,ok,"[]",998,8523
+unknown.spk1.t1.004.wav,unknown,ok,"[]",1897,15513
+unknown.spk1.t1.005.wav,unknown,ok,"[]",1018,8028
+unknown.spk1.t1.006.wav,unknown,ok,"[]",1206,8334
+unknown.spk1.t1.007.wav,unknown,ok,"[]",1076,7122
+unknown.spk1.t1.008.wav,unknown,ok,"[]",856,11815
+unknown.spk1.t1.009.wav,unknown,ok,"[]",957,7676
+unknown.spk1.t1.010.wav,unknown,ok,"[]",1188,8761
+unknown.spk1.t1.011.wav,unknown,ok,"[]",1029,7497
+unknown.spk1.t1.012.wav,unknown,ok,"[]",1156,13145
+unknown.spk1.t1.013.wav,unknown,ok,"[]",1132,13257
+unknown.spk1.t1.014.wav,unknown,ok,"[]",1148,10393
+unknown.spk1.t1.015.wav,unknown,ok,"[]",1155,11685

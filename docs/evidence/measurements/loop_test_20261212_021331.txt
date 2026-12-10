@@ -1,0 +1,8 @@
+loop test 20261212_021331 (peak=14000, reps=1): commands 9/37 correct (24 %)
+  bat_den: 2/8
+  tat_den: 2/6
+  bat_quat: 2/15
+  tat_quat: 3/8
+  none: 28, wrong: 0
+  noise/unknown clips with a false trigger: 0/30
+  mic level heard: median rms 1357, median peak 12802

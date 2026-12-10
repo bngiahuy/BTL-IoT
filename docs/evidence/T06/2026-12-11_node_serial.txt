@@ -1,0 +1,12 @@
+﻿# Node serial COM6, 115200, captured 2026-12-11 17:02:38 (45 s)
+[NOW] sent seq=2 T=28.43 H=66.36
+[NOW] sent seq=3 T=28.46 H=66.48
+[NOW] sent seq=4 T=28.46 H=66.56
+[NOW] sent seq=5 T=28.48 H=66.32
+[NOW] sent seq=6 T=28.47 H=66.57
+[NOW] sent seq=7 T=28.51 H=66.64
+[NOW] sent seq=8 T=28.52 H=66.57
+[NOW] sent seq=9 T=28.53 H=66.30
+[NOW] sent seq=10 T=28.54 H=66.39
+[NOW] sent seq=11 T=28.55 H=66.22
+

@@ -1,0 +1,5 @@
+﻿# GET http://192.168.0.46/api/status  (2026-12-11 17:05:07)
+{"temperature":28.77,"humidity":66.8,"node_online":true,"pkt_loss_pct":0,"light":false,"fan":false,"last_cmd":"","last_cmd_conf":0,"last_cmd_src":"web","voice_n":0,"wifi_rssi":-38,"uptime_s":24,"fw_version":"1.1.0"}
+
+# GET /api/info
+{"mac":"10:20:BA:06:58:0C","ip":"192.168.0.46","channel":1,"free_heap":172124,"flash_size":16777216}

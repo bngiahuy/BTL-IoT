@@ -1,0 +1,7 @@
+voice test 20261212_083140: 19/20 commands applied correctly (95 %)
+  bat_den: 5/5
+  tat_den: 5/5
+  bat_quat: 5/5
+  tat_quat: 4/5
+  none: 0, wrong: 1
+  false triggers in 20 s of normal talking: 1

@@ -1,0 +1,34 @@
+# gateway/test_gateway.py, rerun on 2026-12-11 after the control-state fix (Python 3.14, Flask 3.1.3, paho-mqtt 2.2.0, pytest 9.2.0)
+============================= test session starts =============================
+platform win32 -- Python 3.14.0, pytest-9.2.0, pluggy-1.7.0 -- <repo>\gateway\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: <repo>\gateway
+collecting ... collected 25 items
+
+test_gateway.py::test_rpc_set_fan_forwards_and_replies PASSED            [  4%]
+test_gateway.py::test_rpc_set_light_string_param PASSED                  [  8%]
+test_gateway.py::test_rpc_get_uses_latest PASSED                         [ 12%]
+test_gateway.py::test_rpc_unknown_and_hub_error PASSED                   [ 16%]
+test_gateway.py::test_rpc_garbage_is_ignored PASSED                      [ 20%]
+test_gateway.py::test_aggregate_and_publish PASSED                       [ 24%]
+test_gateway.py::test_poll_once_online_and_offline PASSED                [ 28%]
+test_gateway.py::test_ui_routes PASSED                                   [ 32%]
+test_gateway.py::test_ui_control_updates_cached_state_at_once PASSED     [ 36%]
+test_gateway.py::test_ui_control_hub_failure PASSED                      [ 40%]
+test_gateway.py::test_parse_voice[b\u1eadt \u0111\xe8n-expected0] PASSED [ 44%]
+test_gateway.py::test_parse_voice[T\u1eaft \u0111\xe8n \u0111i-expected1] PASSED [ 48%]
+test_gateway.py::test_parse_voice[m\u1edf qu\u1ea1t-expected2] PASSED    [ 52%]
+test_gateway.py::test_parse_voice[T\u1eaeT QU\u1ea0T-expected3] PASSED   [ 56%]
+test_gateway.py::test_parse_voice[b\u1eadt t\u1eaft \u0111\xe8n-None] PASSED [ 60%]
+test_gateway.py::test_parse_voice[b\u1eadt \u0111\xe8n v\xe0 qu\u1ea1t-None] PASSED [ 64%]
+test_gateway.py::test_parse_voice[xin ch\xe0o-None] PASSED               [ 68%]
+test_gateway.py::test_parse_voice[-None] PASSED                          [ 72%]
+test_gateway.py::test_voice_route_uses_first_matching_alternative PASSED [ 76%]
+test_gateway.py::test_voice_audio_route PASSED                           [ 80%]
+test_gateway.py::test_voice_log_marks_phone_and_sensor_mic PASSED        [ 84%]
+test_gateway.py::test_hub_voice_once_logs_sensor_mic PASSED              [ 88%]
+test_gateway.py::test_hub_set_tags_source PASSED                         [ 92%]
+test_gateway.py::test_loudest_second_centres_on_the_word PASSED          [ 96%]
+test_gateway.py::test_phone_on_hub PASSED                                [100%]
+
+============================= 25 passed in 1.15s ==============================

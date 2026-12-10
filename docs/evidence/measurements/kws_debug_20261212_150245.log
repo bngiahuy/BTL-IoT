@@ -1,0 +1,86 @@
+### (SILENCE - say nothing)
+### BAT DEN
+[DBG] bat_den=0.42 bat_quat=0.00 noise=0.00 tat_den=0.01 tat_quat=0.00 unknown=0.57 | rms=1029 peak=7025
+[DBG] bat_den=0.97 bat_quat=0.00 noise=0.00 tat_den=0.00 tat_quat=0.00 unknown=0.03 | rms=1063 peak=7025
+[KWS] window bat_den 0.97 (63 ms)
+[DBG] bat_den=0.18 bat_quat=0.01 noise=0.00 tat_den=0.47 tat_quat=0.00 unknown=0.34 | rms=1061 peak=7025
+[DBG] bat_den=0.96 bat_quat=0.00 noise=0.00 tat_den=0.0 tat_quat=0.00 unknown=0.04 | rms=1196 peak=7764
+[KWS] window bat_den 0.96 (63 ms)
+[DBG] bat_den=0.93  tat_den=0.00 tat_quat=0.00 unknown=0.07 | rms=1243 peak=7764
+[KWS] window bat_den 0.93 (63 ms)
+[KWS] label=bat_den conf=0.93
+[ACT] device=light on=1 src=voice
+[DBG] bat_den=0.33 bat_quat=0.00 noise=0.00 tat_den=0.63 tat_quat=0.00 unknown=0.04 | rms=1157 peak=7529
+### BAT DEN
+[DBG] bat_den=0.92 bat_quat=0.02 noise=0.00 tat_den=0.01 tat_quat=0.00 unknown=0.05 | rms=1171 peak=8718
+[KWS] window bat_den 0.92 (64 ms)
+[DBG] bat_den=0.81 bat_quat=0.00 noise=0.00 tat_den=0.13 tat_quat=0.00 unknown=0.06 | rms=1325 peak=8718
+[KWS] window bat_den 0.81 (64 ms)
+[DBG] bat_den=0.28 bat_quat=0.00 noise=0.00 tat_den=0 tat_quat=0.00 unknown=0.25 | rms=1154 peak=7659
+### TAT DEN
+[DBG] bat_den=0.32 bat_quat=0.00 noise=0.00 tat_den=0.12 tat_quat=0.00 unknown=0.55 | rms=1349 peak=9759
+[DBG] bat_den=0.29 bat_quat=0.00 noise=0.01 tat_den=0.07 tat_quat=0.00 unknown=0.62 | rms=1428 peak=9759
+[DBG] bat_den=0.43 bat_quat=0.00 noise=0.00 tat_den=0.54 tat_quat=0.00 unknown=0.04 | rms=1428 peak=9759
+[DBG] bat_den=0.12 bat_quat=0.00 noise=0.00 tat_den=0.32 tat_quat=0.00 unknown=0.55 | rms=1113 peak=7712
+[DBG] bat_den=0.04 0 unknown=0.48 | rms=865 peak=7005
+[DBG] bat_den=0.02 bat_quat=0.00 noise=0.00 tat_den=0.95 tat_quat=0.00 unknown=0.04 | rms=865 peak=7005
+[KWS] window tat_den 0.95 (63 ms)
+[DBG] bat_den=0.19 bat_quat=0.00 noise=0.00 tat_den=0.62 tat_quat=0.00 unknown=0.19 | rms=608 peak=4625
+### TAT DEN
+[DBG] bat_den=0.00 bat_quat=0.02 noise=0.01 tat_den=0.60 tat_quat=0.20 unknown=0.16 | rms=487 peak=6108
+[DBG] bat_den=0.14 bat_quat=0.00 noise=0.00 tat_den=0.77 tat_quat=0.00 unknown=0.09 | rms=696 peak=6108
+[KWS] window tat_den 0.77 (63 ms)
+[DBG] bat_den=0.00 bat_quat=0.00 noise=0.00 tat_den=0.99 tat_quat=0.00 unknown=0.01 | rms=705 peak=6108
+[KWS] window tat_den 0.99 (63 ms)
+[KWS] label=tat_den conf=0.99
+[ACT] device=light on=0 src=voice
+[DBG] bat_den=0.14 bat_quat=0.00 noise=0.00 tat_den=0.71 tat_quat=0.00 unknown=0.14 | rms=562 peak=4136
+[KWS] window tat_den 0.71 (59 ms)
+### BAT QUAT
+[DBG] bat_den=0.01 bat_quat=0.41 noise=0.01 tat_den=0.00 tat_quat=0.30 unknown=0.27 | rms=555 peak=5942
+[DBG] tat_den=0.00 tat_quat=0.02 unknown=0.11 | rms=817 peak=5942
+[KWS] window bat_quat 0.78 (64 ms)
+[DBG] bat_den=0.07 bat_quat=0.90 noise=0.00 tat_den=0.00 tat_quat=0.00 unknown=0.02 | rms=817 peak=5942
+[KWS] window bat_quat 0.90 (63 ms)
+[KWS] label=bat_quat conf=0.90
+[ACT] device=fan on=1 src=voice
+[DBG] bat_ tat_den=0.00 tat_quat=0.03 unknown=0.28 | rms=740 peak=5942
+[DBG] bat_den=0.05 bat_quat=0.13 noise=0.20 tat_den=0.09 tat_quat=0.35 unknown=0.18 | rms=422 peak=1830
+### BAT QUAT
+[DBG] bat_den=0.03 bat_quat=0.88 noise=0.00 tat_den= tat_quat=0.02 unknown=0.07 | rms=888 peak=6259
+[KWS] window bat_quat 0.88 (64 ms)
+[DBG] bat_den=0.02 ba | rms=883 peak=6259
+[KWS] window bat_quat 0.96 (67 ms)
+[KWS] label=bat_quat conf=0.96
+[ACT] device=fan on=1 src=voice
+[DBG] tat_quat=0.00 unknown=0.09 | rms=824 peak=6259
+[KWS] window bat_quat 0.88 (59 ms)
+### TAT QUAT
+[DBG] bat_den=0 tat_den=0.00 tat_quat=0.62 unknown=0.05 | rms=843 peak=5465
+[DBG] bat_den=0.00 bat_quat=0.20 noise=0.00 tat_den=0.00 tat_quat=0.80 unknown=0.00 | rms=844 peak=5465
+[KWS] window tat_quat 0.80 (63 ms)
+[DBG] bat_den=0.00 bat_quat=0.39 noise=0.00 tat_den=0.00 tat_quat=0.60 unknown=0.01 | rms=845 peak=5465
+[DBG] bat_den=0.01 bat_quat=0.42 noise=0.05 tat_den=0.00 tat_quat=0.30 unknown=0.22 | rms=694 peak=5092
+[DBG] bat_den=0.02 bat_quat=0.11 noise=0.05 tat_den=0.37 tat_quat=0.37 unknown=0.09 | rms=712 peak=6602
+[DBG] bat_den=0.00 bat_quat=0.20 noise=0.02 tat_den=0.00 tat_quat=0.57 unknown=0.21 | rms=983 peak=6798
+[DBG] bat_den=0.02 bat_quat=0.02 noise=0.01 tat_den=0.02 tat_quat=0.89 unknown=0.05 | rms=981 peak=6798
+[KWS] window tat_quat 0.89 (63 ms)
+[DBG] bat_den=0.02 bat_quat=0.04 noise=0.01 tat_den=0.00 tat_quat=0.86 unknown=0.07 | rms=834 peak=6798
+[KWS] window tat_quat 0.86 (63 ms)
+[KWS] label=tat_quat conf=0.86
+[ACT] device=fan on=0 src=voice
+[DBG] bat_den=0.01 bat_quat=0.00 noise=0.30 tat_den=0.30 tat_quat=0.18 unknown=0.20 | rms=677 peak=6798
+### TAT QUAT
+[DBG] bat_den=0.00 bat_quat=0.10 noise=0.00 tat_den=0.00 tat_quat=0.64 unknown=0.25 | rms=848 peak=7090
+[DBG] bat_den=0.00 bat_quat=0.01 noisat=0.95 unknown=0.03 | rms=850 peak=7090
+[KWS] window tat_quat 0.95 (64 ms)
+[DBG] bat_den=0.05 bat_quat=0.32 noise=0.11 tat_den=0.00 tat_quat=0.36 unknown=0.17 | rms=666 peak=5460
+[DBG] bat_den=0.15 bat_quat=0.23 noise=0.03 tat_den=0.39 tat_quat=0.06 unknown=0.13 | rms=134 peak=598
+[DBG] bat_den=0.08 bat_quat=0.33 noise=0.02 tat_den=0.21 tat_quat=0.08 unknown=0.27 | rms=132 peak=598
+### xin chao cac ban (normal talk)
+[DBG] bat_den=0.63 bat_quat=0.01 noise=0.01 tat_den=0.21 tat_quat=0.00 unknown=0.14 | rms=195 peak=941
+[DBG] bat_den=0.24 bat_quat=0.07 noise=0.01 | rms=197 peak=941
+### hom nay troi dep (normal talk)
+[DBG] bat_den=0.00 bat_quat=0.02 noise=0.02 tat_den=0.39 tat_quat=0.13 unknown=0.44 | rms=390 peak=3051
+[DBG] bat_den=0.33 bat_quat=0.02 noise=0.07 tat_den=0.29 tat_quat=0.00 unknown=0.29 | rms=507 peak=3123
+[DBG] bat_den=0.00 bat_quat=0.01 noise=0.02 tat_den=0.54 tat_quat=0.01 unknown=0.43 | rms=575 peak=3123

@@ -1,0 +1,9 @@
+phone/laptop mic test 20261212_152939: 15/20 accepted correctly (75 %)
+  bat_den: 4/5
+  tat_den: 3/5
+  bat_quat: 4/5
+  tat_quat: 4/5
+  low_conf: 3
+  wrong: 0
+  other: 2
+  none: 0

@@ -1,0 +1,91 @@
+test,sample,ms,ok
+hub GET /api/status,0,37.8,1
+hub GET /api/status,1,46.8,1
+hub GET /api/status,2,33.6,1
+hub GET /api/status,3,35.3,1
+hub GET /api/status,4,49.4,1
+hub GET /api/status,5,53.0,1
+hub GET /api/status,6,38.9,1
+hub GET /api/status,7,36.5,1
+hub GET /api/status,8,24.4,1
+hub GET /api/status,9,29.7,1
+hub GET /api/status,10,34.7,1
+hub GET /api/status,11,54.7,1
+hub GET /api/status,12,45.6,1
+hub GET /api/status,13,31.8,1
+hub GET /api/status,14,52.5,1
+hub GET /api/status,15,30.3,1
+hub GET /api/status,16,15.2,1
+hub GET /api/status,17,14.3,1
+hub GET /api/status,18,26.7,1
+hub GET /api/status,19,15.2,1
+hub GET /api/status,20,56.0,1
+hub GET /api/status,21,20.0,1
+hub GET /api/status,22,34.6,1
+hub GET /api/status,23,55.2,1
+hub GET /api/status,24,40.0,1
+hub GET /api/status,25,13.9,1
+hub GET /api/status,26,38.6,1
+hub GET /api/status,27,31.3,1
+hub GET /api/status,28,30.6,1
+hub GET /api/status,29,40.8,1
+hub POST /api/light,0,31.3,1
+hub POST /api/light,1,51.3,1
+hub POST /api/light,2,49.1,1
+hub POST /api/light,3,58.0,1
+hub POST /api/light,4,39.8,1
+hub POST /api/light,5,45.4,1
+hub POST /api/light,6,62.6,1
+hub POST /api/light,7,19.6,1
+hub POST /api/light,8,34.4,1
+hub POST /api/light,9,36.2,1
+hub POST /api/light,10,46.7,1
+hub POST /api/light,11,37.8,1
+hub POST /api/light,12,30.8,1
+hub POST /api/light,13,34.0,1
+hub POST /api/light,14,49.4,1
+hub POST /api/light,15,38.6,1
+hub POST /api/light,16,50.9,1
+hub POST /api/light,17,44.2,1
+hub POST /api/light,18,67.4,1
+hub POST /api/light,19,39.0,1
+hub POST /api/light,20,35.9,1
+hub POST /api/light,21,51.0,1
+hub POST /api/light,22,27.8,1
+hub POST /api/light,23,39.2,1
+hub POST /api/light,24,41.1,1
+hub POST /api/light,25,42.3,1
+hub POST /api/light,26,40.9,1
+hub POST /api/light,27,21.6,1
+hub POST /api/light,28,36.7,1
+hub POST /api/light,29,32.2,1
+gateway POST /api/control (-> hub),0,99.0,1
+gateway POST /api/control (-> hub),1,96.9,1
+gateway POST /api/control (-> hub),2,89.4,1
+gateway POST /api/control (-> hub),3,62.6,1
+gateway POST /api/control (-> hub),4,111.6,1
+gateway POST /api/control (-> hub),5,107.4,1
+gateway POST /api/control (-> hub),6,98.0,1
+gateway POST /api/control (-> hub),7,64.1,1
+gateway POST /api/control (-> hub),8,122.4,1
+gateway POST /api/control (-> hub),9,95.1,1
+gateway POST /api/control (-> hub),10,96.3,1
+gateway POST /api/control (-> hub),11,87.1,1
+gateway POST /api/control (-> hub),12,74.1,1
+gateway POST /api/control (-> hub),13,79.8,1
+gateway POST /api/control (-> hub),14,96.5,1
+gateway POST /api/control (-> hub),15,92.9,1
+gateway POST /api/control (-> hub),16,106.1,1
+gateway POST /api/control (-> hub),17,67.4,1
+gateway POST /api/control (-> hub),18,84.0,1
+gateway POST /api/control (-> hub),19,99.5,1
+gateway POST /api/control (-> hub),20,95.9,1
+gateway POST /api/control (-> hub),21,81.1,1
+gateway POST /api/control (-> hub),22,70.4,1
+gateway POST /api/control (-> hub),23,66.2,1
+gateway POST /api/control (-> hub),24,79.1,1
+gateway POST /api/control (-> hub),25,52.3,1
+gateway POST /api/control (-> hub),26,103.6,1
+gateway POST /api/control (-> hub),27,98.3,1
+gateway POST /api/control (-> hub),28,85.9,1
+gateway POST /api/control (-> hub),29,80.1,1

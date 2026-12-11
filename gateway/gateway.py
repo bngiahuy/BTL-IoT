@@ -115,8 +115,35 @@ def on_connect(client, userdata, flags, reason_code, properties):
     client.publish("v1/gateway/connect", json.dumps({"device": CHILD_NAME}), qos=1)
 
 
+def handle_rpc(client, raw):
+    """Process one v1/gateway/rpc message, forward to the hub, publish the reply."""
+    try:
+        payload = json.loads(raw)
+        data = payload["data"]
+        method, params, rpc_id = data["method"], data.get("params"), data["id"]
+    except Exception as exc:
+        print("bad RPC:", exc)
+        return
+    ok = True
+    try:
+        if method in ("setFan", "setLight"):
+            dev = "fan" if method == "setFan" else "light"
+            params = hub_set(dev, params).get(dev, to_bool(params))
+        elif method in ("getFan", "getLight"):
+            with lock:
+                params = bool(latest.get("fan" if method == "getFan" else "light"))
+        else:
+            ok = False
+    except Exception as exc:
+        print("RPC error:", exc)
+        ok = False
+    reply = {"device": payload["device"], "id": rpc_id,
+             "data": {"success": ok, "value": params if ok else None}}
+    client.publish("v1/gateway/rpc", json.dumps(reply), qos=1)
+
+
 def on_message(client, userdata, msg):
-    pass
+    handle_rpc(client, msg.payload.decode())
 
 
 def aggregate(batch):
@@ -565,7 +592,9 @@ def main():
     client.username_pw_set(GATEWAY_TOKEN)
     client.on_connect = on_connect
     client.on_message = on_message
-    client.connect(COREIOT_HOST, COREIOT_PORT, keepalive=60)
+    # MQTT_BIND_ADDRESS: local IP of the network card to use (a PC on two networks may have its default route
+    # on a network that resets MQTT connections); empty = let the OS choose.
+    client.connect_async(COREIOT_HOST, COREIOT_PORT, keepalive=60, bind_address=MQTT_BIND)  # retries in background
     client.loop_start()
     threading.Thread(target=poll_loop, daemon=True).start()
     if not VOICE_ON_HUB:  # with the model the hub mic is handled on the hub itself

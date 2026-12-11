@@ -88,6 +88,21 @@ function wifi(r){const q=r>=-60?['Tốt','good']:r>=-75?['Khá','warn']:['Yếu'
 function setSw(id, on){const b=$(id); b.classList.toggle('on', on); b.setAttribute('aria-checked', on);
   $(id+'Text').textContent = on ? 'Đang bật' : 'Đang tắt';}
 
+function render(s){
+  $('temp').textContent = s.temperature === undefined ? '--' : s.temperature.toFixed(1);
+  $('hum').textContent = s.humidity === undefined ? '--' : s.humidity.toFixed(0);
+  $('nodeText').innerHTML = s.node_online ? 'Cảm biến: <span class="good">trực tuyến</span>' : 'Cảm biến: <span class="bad">mất kết nối</span>';
+  $('lossText').textContent = 'Mất gói: ' + s.pkt_loss_pct.toFixed(1) + ' %';
+  if(!pending.fan) setSw('fan', s.fan);
+  if(!pending.light) setSw('light', s.light);
+  $('cmd').textContent = s.last_cmd ? (CMD[s.last_cmd] || s.last_cmd) + ' (' + Math.round(s.last_cmd_conf*100) + '%)' : 'Chưa có';
+  $('src').textContent = s.last_cmd ? (SRC[s.last_cmd_src] || s.last_cmd_src) : '-';
+  $('voice').textContent = s.voice_n;
+  const w = wifi(s.wifi_rssi); $('wifi').textContent = w.t; $('wifi').className = w.c;
+  $('up').textContent = uptime(s.uptime_s);
+  $('fw').textContent = 'Phiên bản ' + s.fw_version;
+}
+
 function setConn(ok){
   $('conn').className = 'dot ' + (ok ? 'ok' : 'bad');
   $('connText').textContent = ok ? 'Đã kết nối' : 'Mất kết nối';
@@ -104,5 +119,18 @@ async function load(){
   $('last').textContent = lastOk ? Math.round((Date.now()-lastOk)/1000) + ' giây trước' : '-';
 }
 
+async function toggle(d){
+  if(pending[d]) return;
+  const b = $(d), want = !b.classList.contains('on');
+  pending[d] = true; b.classList.add('busy'); setSw(d, want);
+  try{
+    const r = await fetch('/api/' + d, {method:'POST', body:JSON.stringify({on:want, src:'web'})});
+    if(!r.ok) throw new Error(r.status);
+  }catch(e){ setSw(d, !want); setConn(false); }
+  pending[d] = false; b.classList.remove('busy'); load();
+}
+
+$('fan').onclick = () => toggle('fan');
+$('light').onclick = () => toggle('light');
 load(); setInterval(() => { if(!document.hidden) load(); }, 2000);
 </script></body></html>

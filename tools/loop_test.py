@@ -29,6 +29,7 @@ TEST = HERE / "audio" / "dataset" / "_upload" / "test"
 OUT = HERE.parent / "docs" / "evidence" / "measurements"
 EXPECT = {"bat_den": ("light", 1), "tat_den": ("light", 0), "bat_quat": ("fan", 1), "tat_quat": ("fan", 0)}
 SR = 16000
+DBG_OK = re.compile(r"^\[DBG\]( \w+=\d\.\d\d)+ \| rms=\d+ peak=\d+$")
 
 
 def load(p):
@@ -56,6 +57,8 @@ def listen(ser, seconds):
         if line.startswith("[ACT]") and "src=voice" in line:
             acts.append((line.split("device=")[1].split()[0], int(line.split("on=")[1].split()[0])))
         elif line.startswith("[DBG]") and "rms=" in line:
+            if not DBG_OK.match(line):          # a garbled serial line: skip it
+                continue
             win = {k: float(v) for k, v in re.findall(r"(\w+)=(\d\.\d\d)", line.split("|")[0])}
             listen.windows.append(win)
             for k, v in win.items():
@@ -104,6 +107,23 @@ def main():
             print(f"{f.name:30} {res:13} rms={rms:5d} peak={peak:5d} best={top}:{cmds.get(top, 0):.2f} own={mine:.2f} {acts}", flush=True)
     OUT.mkdir(parents=True, exist_ok=True)
     stamp = time.strftime("%Y%m%d_%H%M%S")
+    cmd = [r for r in rows if r[1] in EXPECT]
+    oth = [r for r in rows if r[1] not in EXPECT]
+    ok = sum(r[2] == "ok" for r in cmd)
+    lines = [f"loop test {stamp} (peak={a.peak:.0f}, reps={a.reps}): commands {ok}/{len(cmd)} correct ({100 * ok / max(1, len(cmd)):.0f} %)"]
+    for c in EXPECT:
+        sub = [r for r in cmd if r[1] == c]
+        lines.append(f"  {c}: {sum(r[2] == 'ok' for r in sub)}/{len(sub)}")
+    lines.append(f"  none: {sum(r[2] == 'none' for r in cmd)}, wrong: {sum(r[2] == 'wrong' for r in cmd)}")
+    lines.append(f"  noise/unknown clips with a false trigger: {sum(r[2] == 'false_trigger' for r in oth)}/{len(oth)}")
+    lines.append(f"  mic level heard: median rms {int(np.median([r[4] for r in rows]))}, median peak {int(np.median([r[5] for r in rows]))}")
+    (OUT / f"loop_test_{stamp}_windows.json").write_text(json.dumps(wins), encoding="utf-8")
+    (OUT / f"loop_test_{stamp}.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    with open(OUT / f"loop_test_{stamp}.csv", "w", encoding="utf-8") as fh:
+        fh.write("clip,label,result,applied,rms,peak\n")
+        for r in rows:
+            fh.write(f"{r[0]},{r[1]},{r[2]},\"{r[3]}\",{r[4]},{r[5]}\n")
+    print("\n".join(lines))
 
 
 if __name__ == "__main__":

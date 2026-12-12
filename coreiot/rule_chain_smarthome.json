@@ -212,7 +212,7 @@
         "configuration": {
           "scriptLang": "TBEL",
           "jsScript": "return [];",
-          "tbelScript": "if (msg.temperature == null) { return []; }\nvar thrS = metadata.shared_tempThreshold; if (thrS == null) { thrS = metadata.tempThreshold; }\nvar hysS = metadata.shared_tempHysteresis; if (hysS == null) { hysS = metadata.tempHysteresis; }\nvar thr = thrS == null ? 30.0 : parseFloat(thrS);\nvar hys = hysS == null ? 2.0 : parseFloat(hysS);\nvar t = parseFloat('' + msg.temperature);\nif (t > thr) { return ['hot']; }\nif (t < thr) { return ['cool']; }\nreturn [];"
+          "tbelScript": "if (msg.temperature == null) { return []; }\nvar thrS = metadata.shared_tempThreshold; if (thrS == null) { thrS = metadata.tempThreshold; }\nvar hysS = metadata.shared_tempHysteresis; if (hysS == null) { hysS = metadata.tempHysteresis; }\nvar thr = thrS == null ? 30.0 : parseFloat(thrS);\nvar hys = hysS == null ? 2.0 : parseFloat(hysS);\nvar t = parseFloat('' + msg.temperature);\nif (t > thr) { return ['hot']; }\nif (t < thr - hys) { return ['cool']; }\nreturn [];"
         },
         "additionalInfo": {
           "layoutX": 1300,
@@ -458,6 +458,31 @@
         "fromIndex": 11,
         "toIndex": 13,
         "type": "Created"
+      },
+      {
+        "fromIndex": 12,
+        "toIndex": 15,
+        "type": "Cleared"
+      },
+      {
+        "fromIndex": 13,
+        "toIndex": 14,
+        "type": "True"
+      },
+      {
+        "fromIndex": 14,
+        "toIndex": 17,
+        "type": "Success"
+      },
+      {
+        "fromIndex": 15,
+        "toIndex": 16,
+        "type": "True"
+      },
+      {
+        "fromIndex": 16,
+        "toIndex": 17,
+        "type": "Success"
       }
     ],
     "ruleChainConnections": null

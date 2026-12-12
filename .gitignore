@@ -5,3 +5,24 @@ secrets.h
 # OTA binaries are built with secrets.h, so the Wi-Fi password and the device token are inside them.
 # Do not publish them; versions, sizes and SHA-256 are listed in docs/evidence/T14/versions.md
 firmware/hub/ota/*.bin
+
+# build / env
+.pio/
+.venv/
+__pycache__/
+.pytest_cache/
+
+# voice dataset written by tools/audio/collect.py (default --out dataset)
+dataset/
+tools/audio/dataset/
+*.wav
+
+# hand-off zips (some carry the device tokens and Wi-Fi password)
+_handoff/
+*.zip
+
+# backup copies of secrets.h (contain the Wi-Fi password); keep only secrets.h.example
+secrets.h.*
+!secrets.h.example
+.env.*
+!.env.example
